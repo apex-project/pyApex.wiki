@@ -1,8 +1,22 @@
 ### 1. Selection
 
-- Open Views - opens all selected views
+#### Open Views / Открыть виды
 
-- Select Many IDs - select elements by text pasted from Warnings Reports
+**EN**
+
+To save time for rendering each view, this button opens all selected views in one click
+
+> Context: Some views should be selected in project browser
+
+**RU**
+
+Чтобы сэкономить время, которое тратится на рендеринг при открытии вида, эта кнопка открывает несколько выделенных видов одним нажатием.
+> Контекст: Должны быть выбраны несколько видов в браузере проекта
+
+
+#### Select Many IDs
+
+Select elements by text pasted from Warnings Reports
 
 - Zoom Base Point
 
